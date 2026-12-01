@@ -54,7 +54,7 @@
   "devDependencies": {
     "@changesets/cli": "^3.0.3",
     "@sanity/tsconfig": "^2.2.1",
-    "@sanity/tsdown-config": "^0.31.4",
+    "@sanity/tsdown-config": "^0.35.4",
     "@types/node": "^26.6.6",
     "@vitest/coverage-v8": "^5.1.1",
     "knip": "^6.45.1",
