@@ -56,7 +56,7 @@
     "@sanity/tsconfig": "^2.2.1",
     "@sanity/tsdown-config": "^0.31.4",
     "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "knip": "^6.45.1",
     "ls-engines": "^0.10.1",
     "mitata": "^1.0.34",
@@ -64,7 +64,7 @@
     "oxlint": "^1.94.0",
     "tsdown": "^0.23.7",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=22.12.0"
